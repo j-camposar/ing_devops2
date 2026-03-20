@@ -1,0 +1,16 @@
+name: pipeline erroneo
+
+on: 
+  push:
+    - main
+
+jobs:
+  tokens:
+    runs-on: ubuntu-latest
+    steps: 
+      - name: chekout
+        uses: actions/checkout@v4
+      - name: saludo
+        run: echo "hiola mundo"
+      - name: tokens
+        run: echo "${{ secrets.TOKEN }}"
